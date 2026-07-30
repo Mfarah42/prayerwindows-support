@@ -1,63 +1,213 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Prayer Windows — Support</title>
-    <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #19191D; background: #FEFBF6; line-height: 1.6; }
-        .container { max-width: 680px; margin: 0 auto; padding: 60px 24px; }
-        .app-header { text-align: center; margin-bottom: 48px; }
-        .app-name { font-family: 'New York', Georgia, serif; font-size: 34px; font-weight: 700; margin-bottom: 4px; }
-        .app-name .dot { color: #C97A62; }
-        .app-tagline { font-size: 18px; color: #5A5655; }
-        h2 { font-family: 'New York', Georgia, serif; font-size: 22px; font-weight: 600; margin: 40px 0 16px; }
-        p { margin-bottom: 16px; color: #333; }
-        a { color: #C97A62; text-decoration: none; }
-        a:hover { text-decoration: underline; }
-        .divider { border: none; border-top: 1px solid #DEDAD5; margin: 40px 0; }
-        .footer { text-align: center; color: #999; font-size: 14px; margin-top: 48px; }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prayer Windows · Support</title>
+<meta name="description" content="Support and FAQ for Prayer Windows, the iOS app that shows when each prayer window begins and ends. Fully offline, no data collected.">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#FEFBF6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#18181C" media="(prefers-color-scheme: dark)">
+<meta property="og:title" content="Prayer Windows · Support">
+<meta property="og:description" content="Prayer times, honestly. Support and FAQ for the Prayer Windows iOS app.">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="shared.css">
+<link rel="stylesheet" href="phone.css">
+<script src="shared.js" defer></script>
 </head>
 <body>
-    <div class="container">
-        <div class="app-header">
-            <div class="app-name">Prayer Windows<span class="dot">.</span></div>
-            <div class="app-tagline">Prayer times, honestly.</div>
-        </div>
-
-        <h2>Support</h2>
-        <p>Need help with Prayer Windows? We're happy to assist.</p>
-        <p>For questions, feedback, or bug reports, please email:</p>
-        <p><a href="mailto:hello@simplemaf.com">hello@simplemaf.com</a></p>
-
-        <hr class="divider">
-
-        <h2>Frequently asked</h2>
-        <p><strong>Why do my times differ from another app?</strong><br>
-        Trusted calculation methods genuinely disagree — Fajr can vary by 20+
-        minutes between methods in summer — and apps also differ in small
-        rounding conventions. Prayer Windows shows your chosen method in dark
-        ink, other methods as lighter marks, and explains every difference in
-        plain language. See Settings → Conventions to match a specific
-        timetable.</p>
-
-        <p><strong>Why does my mosque's timetable differ?</strong><br>
-        Mosques round times, add safety margins, or follow fixed timetables —
-        by convention, not error. Enter your masjid's published timetable from
-        the Masjids tab to see it side by side with your calculation.</p>
-
-        <p><strong>Does the app collect my data?</strong><br>
-        No. Every prayer time is calculated on your device. No account, no
-        analytics, no location history. See our
-        <a href="privacy.html">Privacy Policy</a>.</p>
-
-        <hr class="divider">
-
-        <p><a href="privacy.html">Privacy Policy</a></p>
-
-        <div class="footer">© 2026 Mohamed Farah</div>
+<nav>
+  <div class="nav-inner">
+    <a class="nav-name serif" href="#top"><img src="icon.png" alt="" width="24" height="24">Prayer Windows<span class="dot">.</span></a>
+    <div class="nav-links">
+      <a href="#faq" class="collapse">FAQ</a>
+      <a href="#contact" class="collapse">Contact</a>
+      <a href="privacy.html">Privacy</a>
+      <button id="themeBtn" class="theme-btn" type="button" aria-label="Switch theme" title="Theme: follows your system"><span id="themeIcon">◐</span></button>
+      <a class="nav-cta" href="mailto:hello@simplemaf.com">Email support</a>
     </div>
+  </div>
+</nav>
+
+<header class="wrap" id="top">
+  <div class="hero-grid">
+    <div>
+      <span class="eyebrow">Support · Prayer Windows for iOS</span>
+      <h1 class="serif">Prayer times, <em>honestly</em>.</h1>
+      <p class="lede">Every prayer is a window, not a deadline. Prayer Windows shows when each one begins <strong>and</strong> ends, why trusted methods disagree, and how your mosque compares — all computed on your device.</p>
+      <div class="btn-row">
+        <a class="btn btn-clay" href="mailto:hello@simplemaf.com">Email support</a>
+        <a class="btn btn-ghost" href="privacy.html">Privacy policy</a>
+      </div>
+      <div class="hero-note">
+        <img src="icon.png" alt="Prayer Windows app icon" width="40" height="40">
+        <span>Questions, feedback, and bug reports usually get a reply within a day.</span>
+      </div>
+    </div>
+    <div class="phone-slot">
+      <div class="phone" aria-hidden="true">
+        <div class="phone-notch"></div>
+        <div class="phone-screen">
+          <div class="pw-notif">
+            <img src="icon.png" alt="" width="26" height="26">
+            <div><b>Maghrib ends in 30 min</b><span>The window closes at 9:15 PM</span></div>
+          </div>
+
+          <div class="pw-top">
+            <b class="serif">Prayer Windows</b>
+            <span>LOS ANGELES, CALIFORNIA</span>
+          </div>
+          <div class="pw-datebar">
+            <i class="pw-nav">‹</i>
+            <div><b>Wednesday, July 29</b><span>15 Safar 1448 AH</span></div>
+            <i class="pw-nav">›</i>
+          </div>
+
+          <div class="pw-hero">
+            <span class="pw-active"><i></i>MAGHRIB · ACTIVE NOW</span>
+            <b class="serif pw-count" id="pwCountdown">30:48</b>
+            <span class="pw-ends">Ends 9:15 PM</span>
+            <div class="pw-barrow">
+              <span>7:57</span>
+              <div class="pw-bar"><i class="pw-bar-fill"></i><i class="pw-bar-knob"></i></div>
+              <span>9:15</span>
+            </div>
+            <span class="pw-barcap">PRAYER WINDOW</span>
+          </div>
+
+          <div class="pw-chart">
+            <div class="pw-chart-keys">
+              <span style="left:11%; color:var(--pw-twilight)">FAJR</span>
+              <span style="left:45%; color:var(--pw-gold)">DHUHR</span>
+              <span style="left:61%; color:var(--pw-olive)">ASR</span>
+              <span style="left:74%; color:var(--pw-rust)">MAGHRIB</span>
+              <span style="left:80%; top:11px; color:var(--pw-twilight)">ISHA</span>
+            </div>
+            <svg viewBox="0 0 260 74" preserveAspectRatio="none">
+              <line class="pw-grid" x1="28" y1="10" x2="28" y2="58"/>
+              <line class="pw-grid" x1="117" y1="10" x2="117" y2="58"/>
+              <line class="pw-grid" x1="158" y1="10" x2="158" y2="58"/>
+              <line class="pw-grid" x1="192" y1="10" x2="192" y2="58"/>
+              <line class="pw-horizon" x1="4" y1="58" x2="256" y2="58"/>
+              <path class="pw-curve-alt" d="M6,57 L24,56 C58,49 88,12 115,12 C138,12 148,25 156,33 C170,45 182,54 190,57 L240,58"/>
+              <path class="pw-curve" d="M6,58 L28,57 C60,50 90,14 117,14 C140,14 150,26 158,34 C172,46 184,54 192,57 L250,58"/>
+              <line class="pw-isha-line" x1="207" y1="12" x2="207" y2="58"/>
+              <circle class="pw-dot" cx="28" cy="57" r="2.8"/>
+              <circle class="pw-dot" cx="117" cy="14" r="2.8"/>
+              <circle class="pw-dot" cx="158" cy="34" r="2.8"/>
+              <circle class="pw-dot" cx="192" cy="57" r="2.8"/>
+              <circle class="pw-moon" cx="207" cy="58" r="4.2"/>
+            </svg>
+            <div class="pw-chart-times">
+              <span style="left:11%">4:44</span>
+              <span style="left:45%">1:02</span>
+              <span style="left:61%">4:44</span>
+              <span style="left:74%">7:57</span>
+              <span style="left:80%; top:9px">9:15</span>
+            </div>
+            <div class="pw-legend">
+              <span><i class="pw-key-solid"></i>ISNA (yours)</span>
+              <span><i class="pw-key-dash"></i>other methods</span>
+              <b>COMPARE ›</b>
+            </div>
+          </div>
+
+          <div class="pw-rows">
+            <div class="pw-row">
+              <i class="pw-pdot" style="--c:var(--pw-twilight)"></i>
+              <div class="pw-name"><span class="serif">Fajr</span><em class="pw-vary">Varies by 21 min across methods · why ›</em></div>
+              <div class="pw-t"><b class="serif">4:44 AM</b><span>until 6:03 AM</span></div>
+            </div>
+            <div class="pw-row">
+              <i class="pw-pdot" style="--c:var(--pw-gold)"></i>
+              <div class="pw-name"><span class="serif">Dhuhr</span></div>
+              <div class="pw-t"><b class="serif">1:02 PM</b><span>until 4:44 PM</span></div>
+            </div>
+            <div class="pw-row">
+              <i class="pw-pdot" style="--c:var(--pw-olive)"></i>
+              <div class="pw-name"><span class="serif">Asr</span></div>
+              <div class="pw-t"><b class="serif">4:44 PM</b><span>until 7:57 PM</span></div>
+            </div>
+            <div class="pw-row pw-row-active">
+              <i class="pw-pdot" style="--c:var(--pw-rust)"></i>
+              <div class="pw-name"><span class="serif">Maghrib</span></div>
+              <div class="pw-t"><b class="serif">7:57 PM</b><span>until 9:15 PM</span></div>
+            </div>
+            <div class="pw-row">
+              <i class="pw-pdot" style="--c:var(--pw-twilight)"></i>
+              <div class="pw-name"><span class="serif">Isha</span></div>
+              <div class="pw-t"><b class="serif">9:15 PM</b><span>until 12:20 AM</span></div>
+            </div>
+          </div>
+
+          <div class="pw-sun-facts">
+            <span>Sunrise 6:03 AM</span><span>Midnight 12:20 AM</span><span>Last third 1:48 AM</span>
+          </div>
+          <p class="pw-hanafi">Hanafi Asr: <b>5:53 PM</b> · both are held by major schools.</p>
+
+          <div class="pw-tabbar">
+            <span class="on"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.4" fill="currentColor"/></svg>Today</span>
+            <span><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><line x1="3.5" y1="10" x2="20.5" y2="10"/></svg>Month</span>
+            <span><svg viewBox="0 0 24 24"><path d="M12 3.5 L16 20 L12 16.5 L8 20 Z"/></svg>Qibla</span>
+            <span><svg viewBox="0 0 24 24"><path d="M12 3.5c3 0 5.5 2.4 5.5 5.4C17.5 13 12 20.5 12 20.5S6.5 13 6.5 8.9C6.5 5.9 9 3.5 12 3.5Z"/><circle cx="12" cy="9" r="1.9" fill="currentColor"/></svg>Masjids</span>
+            <span><svg viewBox="0 0 24 24"><line x1="4" y1="8" x2="20" y2="8"/><line x1="4" y1="16" x2="20" y2="16"/><circle cx="15" cy="8" r="2.2" fill="currentColor"/><circle cx="9" cy="16" r="2.2" fill="currentColor"/></svg>Settings</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ================= FAQ ================= -->
+<section id="faq" class="wrap">
+  <div class="section-head" data-reveal>
+    <span class="eyebrow">FAQ</span>
+    <h2 class="serif">Frequently asked</h2>
+    <p>The questions that come up most, answered the way the app answers them: plainly.</p>
+  </div>
+  <div class="grid" data-reveal-group>
+    <div class="card">
+      <span class="chip">Times</span>
+      <h3 class="serif">Why do my times differ from another app?</h3>
+      <p>Trusted calculation methods genuinely disagree — Fajr can vary by 20+ minutes between methods in summer — and apps also differ in small rounding conventions. Prayer Windows shows your chosen method in dark ink, other methods as lighter marks, and explains every difference in plain language.</p>
+      <span class="applink">Settings → Conventions to match a specific timetable</span>
+    </div>
+    <div class="card">
+      <span class="chip">Mosques</span>
+      <h3 class="serif">Why does my mosque's timetable differ?</h3>
+      <p>Mosques round times, add safety margins, or follow fixed timetables — by convention, not error. Enter your masjid's published timetable from the Masjids tab to see it side by side with your calculation.</p>
+      <span class="applink">Masjids tab → Add timetable</span>
+    </div>
+    <div class="card">
+      <span class="chip">Privacy</span>
+      <h3 class="serif">Does the app collect my data?</h3>
+      <p>No. Every prayer time is calculated on your device. No account, no analytics, no location history. The app works fully offline, in airplane mode included.</p>
+      <a class="applink" href="privacy.html">Read the privacy policy →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact" class="wrap">
+  <div class="section-head" data-reveal>
+    <span class="eyebrow">Contact</span>
+    <h2 class="serif">Need a hand?</h2>
+  </div>
+  <div class="panel" data-reveal>
+    <p><span class="pulse"></span><b>Support is one email away</b></p>
+    <p style="color:var(--ink2); max-width:68ch; margin-top:12px">For questions, feedback, or bug reports, write to <a href="mailto:hello@simplemaf.com" style="color:var(--rust-deep)">hello@simplemaf.com</a>. Include your iOS version and calculation method if it's about times — it makes the fix faster.</p>
+    <p class="stamp">Made by <a href="https://simplemaf.com">SimpleMAF</a> · Updated July 2026</p>
+  </div>
+</section>
+
+<div class="wrap">
+  <footer>
+    <span>© 2026 Mohamed Farah · <a href="privacy.html">Privacy Policy</a></span>
+    <span class="serif" style="font-style:italic">Calm software, honestly made.</span>
+  </footer>
+</div>
 </body>
 </html>
